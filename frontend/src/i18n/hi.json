@@ -1,0 +1,193 @@
+{
+  "langName": "हिन्दी",
+  "disclaimer": "BloodLink केवल दाताओं का समन्वय करता है; चिकित्सीय निर्णय स्वास्थ्य पेशेवरों द्वारा लिए जाते हैं।",
+  "common": {
+    "dashboard": "डैशबोर्ड",
+    "login": "लॉग इन",
+    "register": "शुरू करें",
+    "logout": "लॉग आउट",
+    "accept": "स्वीकार करें",
+    "decline": "अस्वीकार करें",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "search": "खोजें",
+    "loading": "लोड हो रहा है...",
+    "viewAll": "सभी देखें",
+    "markAllRead": "सभी पढ़ा हुआ मानें",
+    "markRead": "पढ़ा हुआ चिह्नित करें",
+    "open": "खोलें",
+    "enableAlerts": "अलर्ट सक्षम करें",
+    "available": "उपलब्ध",
+    "unavailable": "अनुपलब्ध",
+    "critical": "अति आवश्यक",
+    "demoAccount": "डेमो खाता",
+    "demoData": "डेमो डेटा"
+  },
+  "nav": {
+    "about": "परिचय",
+    "howItWorks": "यह कैसे काम करता है",
+    "availability": "उपलब्धता",
+    "qrAccess": "QR एक्सेस",
+    "verifyCert": "प्रमाणपत्र सत्यापित करें",
+    "notifications": "सूचनाएं",
+    "profile": "प्रोफ़ाइल",
+    "emergencyRequests": "आपातकालीन अनुरोध",
+    "myResponses": "मेरी प्रतिक्रियाएं",
+    "donationHistory": "रक्तदान इतिहास",
+    "certificates": "प्रमाणपत्र",
+    "achievements": "उपलब्धियां",
+    "settings": "सेटिंग्स",
+    "hospitalProfile": "अस्पताल प्रोफ़ाइल",
+    "verification": "सत्यापन",
+    "donorSearch": "दाता खोज",
+    "requests": "अनुरोध",
+    "newRequest": "नया अनुरोध",
+    "bloodInventory": "रक्त इन्वेंटरी",
+    "donations": "रक्तदान",
+    "hospitals": "अस्पताल",
+    "users": "उपयोगकर्ता",
+    "analytics": "विश्लेषण",
+    "alertOutbox": "अलर्ट आउटबॉक्स",
+    "auditLog": "ऑडिट लॉग"
+  },
+  "home": {
+    "eyebrow": "आपातकालीन समन्वय",
+    "headline": "रक्तदाताओं को आपात स्थितियों से तेजी से जोड़ना।",
+    "subtitle": "BloodLink अस्पतालों को स्थान-आधारित खोज, आपातकालीन अनुरोध और सुव्यवस्थित समन्वय के माध्यम से संभावित रक्तदाताओं से जुड़ने में मदद करता है।",
+    "ctaDonor": "दाता के रूप में पंजीकरण करें",
+    "ctaHospital": "दाता खोजें (अस्पताल)",
+    "ctaQr": "QR एक्सेस",
+    "howTitle": "यह कैसे काम करता है",
+    "howSubtitle": "तीन भूमिकाएं एक कार्यप्रवाह साझा करती हैं: दाता, सत्यापित अस्पताल और प्रशासक।",
+    "capabilitiesTitle": "प्लेटफ़ॉर्म क्षमताएं",
+    "qrBannerEyebrow": "QR और सत्यापन",
+    "qrBannerTitle": "तत्काल आपातकालीन पहुंच और प्रमाणपत्र सत्यापन",
+    "qrBannerBody": "अस्पताल डेस्क के लिए BloodLink QR पोस्टर डाउनलोड करें या किसी भी डिजिटल रक्तदान प्रमाणपत्र को सत्यापित करें।",
+    "openQr": "QR पोर्टल खोलें",
+    "verifyBtn": "प्रमाणपत्र सत्यापित करें"
+  },
+  "auth": {
+    "loginTitle": "लॉग इन",
+    "loginSubtitle": "अपने पंजीकृत खाते का उपयोग करें। एडमिन खाते अलग से जारी किए जाते हैं।",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "signIn": "साइन इन करें",
+    "signingIn": "साइन इन हो रहा है...",
+    "newHere": "BloodLink पर नए हैं?",
+    "createAccount": "खाता बनाएं",
+    "registerTitle": "खाता बनाएं",
+    "registerSubtitle": "दाता या अस्पताल चुनें। प्रशासक खाते यहां नहीं बनाए जाते।",
+    "donorRole": "दाता",
+    "hospitalRole": "अस्पताल",
+    "fullName": "पूरा नाम",
+    "yourName": "आपका नाम",
+    "phone": "फ़ोन",
+    "bloodGroup": "रक्त समूह",
+    "city": "शहर",
+    "area": "क्षेत्र",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "passwordRule": "कम से कम 8 अक्षर, एक बड़ा अक्षर, एक छोटा अक्षर, एक अंक और एक विशेष चिह्न।",
+    "alreadyRegistered": "पहले से पंजीकृत हैं?"
+  },
+  "donorDash": {
+    "label": "दाता डैशबोर्ड",
+    "welcome": "स्वागत है, {name}",
+    "viewRequests": "अनुरोध देखें",
+    "certificates": "प्रमाणपत्र",
+    "profileCompletion": "प्रोफ़ाइल पूर्णता",
+    "editProfile": "प्रोफ़ाइल संपादित करें",
+    "bloodGroup": "रक्त समूह",
+    "availability": "उपलब्धता",
+    "verifiedDonations": "सत्यापित रक्तदान",
+    "lastVerified": "अंतिम सत्यापित",
+    "history": "इतिहास",
+    "nextSuggested": "रक्तदान पर विचार करने की अगली सुझाई गई तिथि",
+    "noVerifiedYet": "अभी तक कोई सत्यापित रक्तदान दर्ज नहीं है",
+    "eligibilityDisclaimer": "पात्रता का निर्णय स्वास्थ्य पेशेवरों द्वारा किया जाता है।",
+    "recentRequests": "हाल के मिलान वाले अनुरोध",
+    "noMatchingRequests": "अभी आपके रक्त समूह और शहर से मेल खाने वाला कोई खुला अनुरोध नहीं है।",
+    "achievementsTitle": "उपलब्धियां और बैज",
+    "allMilestones": "सभी मील के पत्थर",
+    "recentNotifications": "हाल की सूचनाएं"
+  },
+  "hospitalDash": {
+    "label": "अस्पताल डैशबोर्ड",
+    "searchDonors": "दाता खोजें",
+    "createRequest": "अनुरोध बनाएं",
+    "seeVerification": "सत्यापन स्थिति देखें",
+    "verification": "सत्यापन",
+    "viewStatus": "स्थिति देखें",
+    "openRequests": "खुले अनुरोध",
+    "inProgress": "प्रगति पर",
+    "donorResponses": "दाता प्रतिक्रियाएं",
+    "verifiedDonations": "सत्यापित रक्तदान",
+    "manageRecords": "रिकॉर्ड प्रबंधित करें",
+    "recentRequests": "हाल के अनुरोध",
+    "manageAll": "सभी प्रबंधित करें"
+  },
+  "adminDash": {
+    "title": "एडमिन डैशबोर्ड",
+    "subtitle": "आंकड़े डेटाबेस से लिए गए हैं। सीड किए गए रिकॉर्ड डेमो डेटा के रूप में चिह्नित हैं।",
+    "runEscalation": "अभी एस्केलेशन जांच चलाएं",
+    "reviewDonations": "रक्तदान समीक्षा",
+    "hospitalVerification": "अस्पताल सत्यापन",
+    "recentActivity": "हाल की सिस्टम गतिविधि",
+    "monitorRequests": "अनुरोध मॉनिटर करें"
+  },
+  "notifUI": {
+    "title": "सूचनाएं",
+    "unreadCount": "{count} अपठित सूचना(एं)।",
+    "all": "सभी",
+    "unread": "अपठित",
+    "emptyAll": "अभी तक कोई सूचना नहीं है।",
+    "emptyUnread": "कोई अपठित सूचना नहीं है",
+    "emptyBody": "अनुरोध, प्रतिक्रिया, सत्यापन और रक्तदान के अपडेट यहां दिखाई देंगे।",
+    "loadMore": "और लोड करें"
+  },
+  "notif": {
+    "emergency_request": {
+      "title": "{city} में {urgency} {blood_group} अनुरोध",
+      "message": "{city} के {hospital} ने {urgency} {blood_group} रक्त अनुरोध पोस्ट किया: '{title}'।"
+    },
+    "request_response": {
+      "title": "दाता ने अनुरोध {decision} किया",
+      "message": "{donor} ने आपका आपातकालीन अनुरोध '{title}' {decision} किया।"
+    },
+    "request_status": {
+      "title": "अनुरोध स्थिति: {status}",
+      "message": "{hospital} ने '{title}' की स्थिति {status} कर दी है।"
+    },
+    "request_escalation_donor": {
+      "title": "{city} में एस्केलेटेड {blood_group} अनुरोध",
+      "message": "{city} के {hospital} को {blood_group} रक्त चाहिए (स्तर {level}): '{title}'।"
+    },
+    "donation_verified": {
+      "title": "रक्तदान सत्यापित",
+      "message": "आपका रक्तदान ({reference_code}) सत्यापित हो गया है।"
+    },
+    "certificate_ready": {
+      "title": "रक्तदान प्रमाणपत्र उपलब्ध",
+      "message": "आपका डिजिटल प्रमाणपत्र ({certificate_number}) डाउनलोड के लिए तैयार है।"
+    },
+    "hospital_verification": {
+      "title": "अस्पताल सत्यापन {status}",
+      "message": "आपके अस्पताल की सत्यापन स्थिति अब {status} है।"
+    },
+    "low_stock_alert": {
+      "title": "कम स्टॉक अलर्ट: {blood_group} ({status})",
+      "message": "{hospital} में {blood_group} स्टॉक {status} है ({units} यूनिट)।"
+    },
+    "location_sharing": {
+      "title": "दाता {donor} रास्ते में हैं",
+      "message": "दाता {donor} ने '{title}' के लिए लाइव लोकेशन साझा करना शुरू किया है।"
+    },
+    "location_stopped": {
+      "title": "दाता {donor} ने लोकेशन साझा करना बंद किया",
+      "message": "दाता {donor} ने '{title}' के लिए लाइव लोकेशन साझा करना बंद कर दिया है।"
+    },
+    "donor_arrived": {
+      "title": "दाता {donor} पास पहुंच गए हैं",
+      "message": "दाता {donor} '{title}' के लिए {hospital} से 100 मीटर के भीतर हैं।"
+    }
+  }
+}

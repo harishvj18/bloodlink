@@ -1,0 +1,193 @@
+{
+  "langName": "English",
+  "disclaimer": "BloodLink coordinates donors; medical decisions are made by healthcare professionals.",
+  "common": {
+    "dashboard": "Dashboard",
+    "login": "Log in",
+    "register": "Get started",
+    "logout": "Log out",
+    "accept": "Accept",
+    "decline": "Decline",
+    "save": "Save",
+    "cancel": "Cancel",
+    "search": "Search",
+    "loading": "Loading...",
+    "viewAll": "View all",
+    "markAllRead": "Mark all as read",
+    "markRead": "Mark read",
+    "open": "Open",
+    "enableAlerts": "Enable alerts",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "critical": "Critical",
+    "demoAccount": "Demo account",
+    "demoData": "Demo data"
+  },
+  "nav": {
+    "about": "About",
+    "howItWorks": "How it works",
+    "availability": "Availability",
+    "qrAccess": "QR access",
+    "verifyCert": "Verify certificate",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "emergencyRequests": "Emergency requests",
+    "myResponses": "My responses",
+    "donationHistory": "Donation history",
+    "certificates": "Certificates",
+    "achievements": "Achievements",
+    "settings": "Settings",
+    "hospitalProfile": "Hospital profile",
+    "verification": "Verification",
+    "donorSearch": "Donor search",
+    "requests": "Requests",
+    "newRequest": "New request",
+    "bloodInventory": "Blood inventory",
+    "donations": "Donations",
+    "hospitals": "Hospitals",
+    "users": "Users",
+    "analytics": "Analytics",
+    "alertOutbox": "Alert outbox",
+    "auditLog": "Audit log"
+  },
+  "home": {
+    "eyebrow": "Emergency coordination",
+    "headline": "Connecting Blood Donors to Emergencies. Faster.",
+    "subtitle": "BloodLink helps hospitals connect with potential blood donors through location-based discovery, emergency requests and a streamlined donor coordination platform.",
+    "ctaDonor": "Register as a donor",
+    "ctaHospital": "Find donors (Hospitals)",
+    "ctaQr": "QR access",
+    "howTitle": "How it works",
+    "howSubtitle": "Three roles share one workflow: donors, verified hospitals and administrators.",
+    "capabilitiesTitle": "Platform capabilities",
+    "qrBannerEyebrow": "QR & Verification",
+    "qrBannerTitle": "Instant emergency access and certificate verification",
+    "qrBannerBody": "Download BloodLink's QR poster for hospital desks or verify any digital donation certificate by reference number.",
+    "openQr": "Open QR portal",
+    "verifyBtn": "Verify certificate"
+  },
+  "auth": {
+    "loginTitle": "Log in",
+    "loginSubtitle": "Use the account you registered. Admins are issued separately.",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in...",
+    "newHere": "New to BloodLink?",
+    "createAccount": "Create an account",
+    "registerTitle": "Create an account",
+    "registerSubtitle": "Choose donor or hospital. Administrator accounts are not created here.",
+    "donorRole": "Donor",
+    "hospitalRole": "Hospital",
+    "fullName": "Full name",
+    "yourName": "Your name",
+    "phone": "Phone",
+    "bloodGroup": "Blood group",
+    "city": "City",
+    "area": "Area",
+    "confirmPassword": "Confirm password",
+    "passwordRule": "At least 8 characters with uppercase, lowercase, a number, and a special character.",
+    "alreadyRegistered": "Already registered?"
+  },
+  "donorDash": {
+    "label": "Donor dashboard",
+    "welcome": "Welcome, {name}",
+    "viewRequests": "View requests",
+    "certificates": "Certificates",
+    "profileCompletion": "Profile completion",
+    "editProfile": "Edit profile",
+    "bloodGroup": "Blood group",
+    "availability": "Availability",
+    "verifiedDonations": "Verified donations",
+    "lastVerified": "Last verified",
+    "history": "History",
+    "nextSuggested": "Next suggested date to consider donating",
+    "noVerifiedYet": "No verified donations recorded yet",
+    "eligibilityDisclaimer": "Eligibility is decided by healthcare professionals.",
+    "recentRequests": "Recent matching requests",
+    "noMatchingRequests": "No open requests match your blood group and city right now.",
+    "achievementsTitle": "Achievements & badges",
+    "allMilestones": "All milestones",
+    "recentNotifications": "Recent notifications"
+  },
+  "hospitalDash": {
+    "label": "Hospital dashboard",
+    "searchDonors": "Search donors",
+    "createRequest": "Create request",
+    "seeVerification": "See verification status",
+    "verification": "Verification",
+    "viewStatus": "View status",
+    "openRequests": "Open requests",
+    "inProgress": "In progress",
+    "donorResponses": "Donor responses",
+    "verifiedDonations": "Verified donations",
+    "manageRecords": "Manage records",
+    "recentRequests": "Recent requests",
+    "manageAll": "Manage all"
+  },
+  "adminDash": {
+    "title": "Admin dashboard",
+    "subtitle": "Counts are queried from the database. Seeded records are labeled demo data.",
+    "runEscalation": "Run escalation check now",
+    "reviewDonations": "Review donations",
+    "hospitalVerification": "Hospital verification",
+    "recentActivity": "Recent system activity",
+    "monitorRequests": "Monitor requests"
+  },
+  "notifUI": {
+    "title": "Notifications",
+    "unreadCount": "{count} unread notification(s).",
+    "all": "All",
+    "unread": "Unread",
+    "emptyAll": "No notifications yet.",
+    "emptyUnread": "No unread notifications",
+    "emptyBody": "Updates on requests, responses, verification and donations appear here.",
+    "loadMore": "Load more"
+  },
+  "notif": {
+    "emergency_request": {
+      "title": "{urgency} {blood_group} request in {city}",
+      "message": "{hospital} in {city} posted a {urgency} {blood_group} blood request: '{title}'."
+    },
+    "request_response": {
+      "title": "Donor {decision} request",
+      "message": "{donor} {decision} your emergency request '{title}'."
+    },
+    "request_status": {
+      "title": "Request status: {status}",
+      "message": "{hospital} updated '{title}' to {status}."
+    },
+    "request_escalation_donor": {
+      "title": "Escalated critical {blood_group} request in {city}",
+      "message": "{hospital} in {city} needs {blood_group} blood (level {level}): '{title}'."
+    },
+    "donation_verified": {
+      "title": "Donation verified",
+      "message": "Your donation ({reference_code}) has been verified."
+    },
+    "certificate_ready": {
+      "title": "Donation certificate available",
+      "message": "Your digital certificate ({certificate_number}) is ready to download."
+    },
+    "hospital_verification": {
+      "title": "Hospital verification {status}",
+      "message": "Your hospital verification status is now {status}."
+    },
+    "low_stock_alert": {
+      "title": "Low stock alert: {blood_group} ({status})",
+      "message": "{blood_group} stock at {hospital} is {status} ({units} units)."
+    },
+    "location_sharing": {
+      "title": "Donor {donor} is on the way",
+      "message": "Donor {donor} started sharing live location for '{title}'."
+    },
+    "location_stopped": {
+      "title": "Donor {donor} stopped sharing location",
+      "message": "Donor {donor} stopped live location sharing for '{title}'."
+    },
+    "donor_arrived": {
+      "title": "Donor {donor} arrived nearby",
+      "message": "Donor {donor} is within 100 m of {hospital} for '{title}'."
+    }
+  }
+}

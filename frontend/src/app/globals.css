@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #0f172a;
+  background: #ffffff;
+  font-family: var(--font-inter), "Noto Sans Devanagari", "Noto Sans Kannada", sans-serif;
+}
+
+::selection {
+  background: #fecaca;
+}

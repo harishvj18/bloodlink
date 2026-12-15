@@ -1,0 +1,193 @@
+{
+  "langName": "ಕನ್ನಡ",
+  "disclaimer": "BloodLink ದಾನಿಗಳನ್ನು ಸಂಯೋಜಿಸುತ್ತದೆ; ವೈದ್ಯಕೀಯ ನಿರ್ಧಾರಗಳನ್ನು ಆರೋಗ್ಯ ವೃತ್ತಿಪರರು ತೆಗೆದುಕೊಳ್ಳುತ್ತಾರೆ.",
+  "common": {
+    "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "login": "ಲಾಗ್ ಇನ್",
+    "register": "ಪ್ರಾರಂಭಿಸಿ",
+    "logout": "ಲಾಗ್ ಔಟ್",
+    "accept": "ಒಪ್ಪಿಕೊಳ್ಳಿ",
+    "decline": "ತಿರಸ್ಕರಿಸಿ",
+    "save": "ಉಳಿಸಿ",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "search": "ಹುಡುಕಿ",
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "viewAll": "ಎಲ್ಲಾ ನೋಡಿ",
+    "markAllRead": "ಎಲ್ಲಾ ಓದಿದಂತೆ ಗುರುತಿಸಿ",
+    "markRead": "ಓದಿದಂತೆ ಗುರುತಿಸಿ",
+    "open": "ತೆರೆಯಿರಿ",
+    "enableAlerts": "ಎಚ್ಚರಿಕೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ",
+    "available": "ಲಭ್ಯವಿದೆ",
+    "unavailable": "ಲಭ್ಯವಿಲ್ಲ",
+    "critical": "ಅತ್ಯಂತ ತುರ್ತು",
+    "demoAccount": "ಡೆಮೊ ಖಾತೆ",
+    "demoData": "ಡೆಮೊ ಡೇಟಾ"
+  },
+  "nav": {
+    "about": "ಕುರಿತು",
+    "howItWorks": "ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
+    "availability": "ಲಭ್ಯತೆ",
+    "qrAccess": "QR ಪ್ರವೇಶ",
+    "verifyCert": "ಪ್ರಮಾಣಪತ್ರ ಪರಿಶೀಲಿಸಿ",
+    "notifications": "ಸೂಚನೆಗಳು",
+    "profile": "ಪ್ರೊಫೈಲ್",
+    "emergencyRequests": "ತುರ್ತು ವಿನಂತಿಗಳು",
+    "myResponses": "ನನ್ನ ಪ್ರತಿಕ್ರಿಯೆಗಳು",
+    "donationHistory": "ರಕ್ತದಾನ ಇತಿಹಾಸ",
+    "certificates": "ಪ್ರಮಾಣಪತ್ರಗಳು",
+    "achievements": "ಸಾಧನೆಗಳು",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "hospitalProfile": "ಆಸ್ಪತ್ರೆ ಪ್ರೊಫೈಲ್",
+    "verification": "ಪರಿಶೀಲನೆ",
+    "donorSearch": "ದಾನಿ ಹುಡುಕಾಟ",
+    "requests": "ವಿನಂತಿಗಳು",
+    "newRequest": "ಹೊಸ ವಿನಂತಿ",
+    "bloodInventory": "ರಕ್ತದ ಸಂಗ್ರಹ",
+    "donations": "ರಕ್ತದಾನಗಳು",
+    "hospitals": "ಆಸ್ಪತ್ರೆಗಳು",
+    "users": "ಬಳಕೆದಾರರು",
+    "analytics": "ವಿಶ್ಲೇಷಣೆ",
+    "alertOutbox": "ಅಲರ್ಟ್ ಔಟ್‌ಬಾಕ್ಸ್",
+    "auditLog": "ಆಡಿಟ್ ಲಾಗ್"
+  },
+  "home": {
+    "eyebrow": "ತುರ್ತು ಸಂಯೋಜನೆ",
+    "headline": "ರಕ್ತದಾನಿಗಳನ್ನು ತುರ್ತು ಪರಿಸ್ಥಿತಿಗಳಿಗೆ ವೇಗವಾಗಿ ಸಂಪರ್ಕಿಸುವುದು.",
+    "subtitle": "ಸ್ಥಳ-ಆಧಾರಿತ ಹುಡುಕಾಟ, ತುರ್ತು ವಿನಂತಿಗಳು ಮತ್ತು ಸುಗಮ ದಾನಿ ಸಂಯೋಜನೆಯ ಮೂಲಕ ಆಸ್ಪತ್ರೆಗಳು ಸಂಭಾವ್ಯ ರಕ್ತದಾನಿಗಳೊಂದಿಗೆ ಸಂಪರ್ಕ ಸಾಧಿಸಲು BloodLink ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+    "ctaDonor": "ದಾನಿಯಾಗಿ ನೋಂದಾಯಿಸಿ",
+    "ctaHospital": "ದಾನಿಗಳನ್ನು ಹುಡುಕಿ (ಆಸ್ಪತ್ರೆಗಳು)",
+    "ctaQr": "QR ಪ್ರವೇಶ",
+    "howTitle": "ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
+    "howSubtitle": "ಮೂರು ಪಾತ್ರಗಳು ಒಂದೇ ಕಾರ್ಯಪ್ರವಾಹವನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ: ದಾನಿಗಳು, ಪರಿಶೀಲಿಸಿದ ಆಸ್ಪತ್ರೆಗಳು ಮತ್ತು ನಿರ್ವಾಹಕರು.",
+    "capabilitiesTitle": "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಾಮರ್ಥ್ಯಗಳು",
+    "qrBannerEyebrow": "QR ಮತ್ತು ಪರಿಶೀಲನೆ",
+    "qrBannerTitle": "ತಕ್ಷಣದ ತುರ್ತು ಪ್ರವೇಶ ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ ಪರಿಶೀಲನೆ",
+    "qrBannerBody": "ಆಸ್ಪತ್ರೆ ಡೆಸ್ಕ್‌ಗಳಿಗಾಗಿ BloodLink QR ಪೋಸ್ಟರ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಅಥವಾ ಡಿಜಿಟಲ್ ರಕ್ತದಾನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    "openQr": "QR ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ",
+    "verifyBtn": "ಪ್ರಮಾಣಪತ್ರ ಪರಿಶೀಲಿಸಿ"
+  },
+  "auth": {
+    "loginTitle": "ಲಾಗ್ ಇನ್",
+    "loginSubtitle": "ನೀವು ನೋಂದಾಯಿಸಿದ ಖಾತೆಯನ್ನು ಬಳಸಿ. ನಿರ್ವಾಹಕ ಖಾತೆಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ನೀಡಲಾಗುತ್ತದೆ.",
+    "email": "ಇಮೇಲ್",
+    "password": "ಪಾಸ್‌ವರ್ಡ್",
+    "signIn": "ಸೈನ್ ಇನ್ ಮಾಡಿ",
+    "signingIn": "ಸೈನ್ ಇನ್ ಆಗುತ್ತಿದೆ...",
+    "newHere": "BloodLink ಗೆ ಹೊಸಬರೇ?",
+    "createAccount": "ಖಾತೆ ರಚಿಸಿ",
+    "registerTitle": "ಖಾತೆ ರಚಿಸಿ",
+    "registerSubtitle": "ದಾನಿ ಅಥವಾ ಆಸ್ಪತ್ರೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ನಿರ್ವಾಹಕ ಖಾತೆಗಳನ್ನು ಇಲ್ಲಿ ರಚಿಸಲಾಗುವುದಿಲ್ಲ.",
+    "donorRole": "ದಾನಿ",
+    "hospitalRole": "ಆಸ್ಪತ್ರೆ",
+    "fullName": "ಪೂರ್ಣ ಹೆಸರು",
+    "yourName": "ನಿಮ್ಮ ಹೆಸರು",
+    "phone": "ಫೋನ್",
+    "bloodGroup": "ರಕ್ತದ ಗುಂಪು",
+    "city": "ನಗರ",
+    "area": "ಪ್ರದೇಶ",
+    "confirmPassword": "ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ",
+    "passwordRule": "ಕನಿಷ್ಠ 8 ಅಕ್ಷರಗಳು, ದೊಡ್ಡ ಅಕ್ಷರ, ಸಣ್ಣ ಅಕ್ಷರ, ಸಂಖ್ಯೆ ಮತ್ತು ವಿಶೇಷ ಚಿಹ್ನೆ ಇರಬೇಕು.",
+    "alreadyRegistered": "ಈಗಾಗಲೇ ನೋಂದಾಯಿಸಿದ್ದೀರಾ?"
+  },
+  "donorDash": {
+    "label": "ದಾನಿ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "welcome": "ಸ್ವಾಗತ, {name}",
+    "viewRequests": "ವಿನಂತಿಗಳನ್ನು ನೋಡಿ",
+    "certificates": "ಪ್ರಮಾಣಪತ್ರಗಳು",
+    "profileCompletion": "ಪ್ರೊಫೈಲ್ ಪೂರ್ಣತೆ",
+    "editProfile": "ಪ್ರೊಫೈಲ್ ತಿದ್ದುಪಡಿ",
+    "bloodGroup": "ರಕ್ತದ ಗುಂಪು",
+    "availability": "ಲಭ್ಯತೆ",
+    "verifiedDonations": "ಪರಿಶೀಲಿಸಿದ ರಕ್ತದಾನಗಳು",
+    "lastVerified": "ಕೊನೆಯ ಪರಿಶೀಲನೆ",
+    "history": "ಇತಿಹಾಸ",
+    "nextSuggested": "ರಕ್ತದಾನವನ್ನು ಪರಿಗಣಿಸಲು ಮುಂದಿನ ಸೂಚಿತ ದಿನಾಂಕ",
+    "noVerifiedYet": "ಇನ್ನೂ ಯಾವುದೇ ಪರಿಶೀಲಿಸಿದ ರಕ್ತದಾನ ದಾಖಲಾಗಿಲ್ಲ",
+    "eligibilityDisclaimer": "ಅರ್ಹತೆಯನ್ನು ಆರೋಗ್ಯ ವೃತ್ತಿಪರರು ನಿರ್ಧರಿಸುತ್ತಾರೆ.",
+    "recentRequests": "ಇತ್ತೀಚಿನ ಹೊಂದಾಣಿಕೆಯ ವಿನಂತಿಗಳು",
+    "noMatchingRequests": "ಪ್ರಸ್ತುತ ನಿಮ್ಮ ರಕ್ತದ ಗುಂಪು ಮತ್ತು ನಗರಕ್ಕೆ ಹೊಂದಾಣಿಕೆಯಾಗುವ ತೆರೆದ ವಿನಂತಿಗಳಿಲ್ಲ.",
+    "achievementsTitle": "ಸಾಧನೆಗಳು ಮತ್ತು ಬ್ಯಾಡ್ಜ್‌ಗಳು",
+    "allMilestones": "ಎಲ್ಲಾ ಮೈಲಿಗಲ್ಲುಗಳು",
+    "recentNotifications": "ಇತ್ತೀಚಿನ ಸೂಚನೆಗಳು"
+  },
+  "hospitalDash": {
+    "label": "ಆಸ್ಪತ್ರೆ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "searchDonors": "ದಾನಿಗಳನ್ನು ಹುಡುಕಿ",
+    "createRequest": "ವಿನಂತಿ ರಚಿಸಿ",
+    "seeVerification": "ಪರಿಶೀಲನೆ ಸ್ಥಿತಿ ನೋಡಿ",
+    "verification": "ಪರಿಶೀಲನೆ",
+    "viewStatus": "ಸ್ಥಿತಿ ನೋಡಿ",
+    "openRequests": "ತೆರೆದ ವಿನಂತಿಗಳು",
+    "inProgress": "ಪ್ರಗತಿಯಲ್ಲಿದೆ",
+    "donorResponses": "ದಾನಿ ಪ್ರತಿಕ್ರಿಯೆಗಳು",
+    "verifiedDonations": "ಪರಿಶೀಲಿಸಿದ ರಕ್ತದಾನಗಳು",
+    "manageRecords": "ದಾಖಲೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
+    "recentRequests": "ಇತ್ತೀಚಿನ ವಿನಂತಿಗಳು",
+    "manageAll": "ಎಲ್ಲಾ ನಿರ್ವಹಿಸಿ"
+  },
+  "adminDash": {
+    "title": "ನಿರ್ವಾಹಕ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "subtitle": "ಅಂಕಿಅಂಶಗಳನ್ನು ಡೇಟಾಬೇಸ್‌ನಿಂದ ಪಡೆಯಲಾಗಿದೆ. ಬೀಜೀಕರಿಸಿದ ದಾಖಲೆಗಳನ್ನು ಡೆಮೊ ಡೇಟಾ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ.",
+    "runEscalation": "ಈಗ ಎಸ್ಕಲೇಷನ್ ಪರಿಶೀಲನೆ ಚಲಾಯಿಸಿ",
+    "reviewDonations": "ರಕ್ತದಾನ ಪರಿಶೀಲನೆ",
+    "hospitalVerification": "ಆಸ್ಪತ್ರೆ ಪರಿಶೀಲನೆ",
+    "recentActivity": "ಇತ್ತೀಚಿನ ಸಿಸ್ಟಮ್ ಚಟುವಟಿಕೆ",
+    "monitorRequests": "ವಿನಂತಿಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ"
+  },
+  "notifUI": {
+    "title": "ಸೂಚನೆಗಳು",
+    "unreadCount": "{count} ಓದದ ಸೂಚನೆ(ಗಳು).",
+    "all": "ಎಲ್ಲಾ",
+    "unread": "ಓದದವು",
+    "emptyAll": "ಇನ್ನೂ ಯಾವುದೇ ಸೂಚನೆಗಳಿಲ್ಲ.",
+    "emptyUnread": "ಓದದ ಸೂಚನೆಗಳಿಲ್ಲ",
+    "emptyBody": "ವಿನಂತಿಗಳು, ಪ್ರತಿಕ್ರಿಯೆಗಳು, ಪರಿಶೀಲನೆ ಮತ್ತು ರಕ್ತದಾನದ ನವೀಕರಣಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.",
+    "loadMore": "ಇನ್ನಷ್ಟು ಲೋಡ್ ಮಾಡಿ"
+  },
+  "notif": {
+    "emergency_request": {
+      "title": "{city} ನಲ್ಲಿ {urgency} {blood_group} ವಿನಂತಿ",
+      "message": "{city} ನ {hospital} {urgency} {blood_group} ರಕ್ತ ವಿನಂತಿಯನ್ನು ಪೋಸ್ಟ್ ಮಾಡಿದೆ: '{title}'."
+    },
+    "request_response": {
+      "title": "ದಾನಿ ವಿನಂತಿಯನ್ನು {decision}",
+      "message": "{donor} ನಿಮ್ಮ ತುರ್ತು ವಿನಂತಿ '{title}' ಅನ್ನು {decision}."
+    },
+    "request_status": {
+      "title": "ವಿನಂತಿ ಸ್ಥಿತಿ: {status}",
+      "message": "{hospital} '{title}' ಸ್ಥಿತಿಯನ್ನು {status} ಗೆ ನವೀಕರಿಸಿದೆ."
+    },
+    "request_escalation_donor": {
+      "title": "{city} ನಲ್ಲಿ ಎಸ್ಕಲೇಟೆಡ್ {blood_group} ವಿನಂತಿ",
+      "message": "{city} ನ {hospital} ಗೆ {blood_group} ರಕ್ತ ಬೇಕಾಗಿದೆ (ಹಂತ {level}): '{title}'."
+    },
+    "donation_verified": {
+      "title": "ರಕ್ತದಾನ ಪರಿಶೀಲಿಸಲಾಗಿದೆ",
+      "message": "ನಿಮ್ಮ ರಕ್ತದಾನ ({reference_code}) ಪರಿಶೀಲಿಸಲಾಗಿದೆ."
+    },
+    "certificate_ready": {
+      "title": "ರಕ್ತದಾನ ಪ್ರಮಾಣಪತ್ರ ಲಭ್ಯವಿದೆ",
+      "message": "ನಿಮ್ಮ ಡಿಜಿಟಲ್ ಪ್ರಮಾಣಪತ್ರ ({certificate_number}) ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಿದ್ಧವಾಗಿದೆ."
+    },
+    "hospital_verification": {
+      "title": "ಆಸ್ಪತ್ರೆ ಪರಿಶೀಲನೆ {status}",
+      "message": "ನಿಮ್ಮ ಆಸ್ಪತ್ರೆ ಪರಿಶೀಲನೆ ಸ್ಥಿತಿ ಈಗ {status} ಆಗಿದೆ."
+    },
+    "low_stock_alert": {
+      "title": "ಕಡಿಮೆ ಸಂಗ್ರಹ ಎಚ್ಚರಿಕೆ: {blood_group} ({status})",
+      "message": "{hospital} ನಲ್ಲಿ {blood_group} ಸಂಗ್ರಹ {status} ಆಗಿದೆ ({units} ಯೂನಿಟ್)."
+    },
+    "location_sharing": {
+      "title": "ದಾನಿ {donor} ದಾರಿಯಲ್ಲಿದ್ದಾರೆ",
+      "message": "ದಾನಿ {donor} '{title}' ಗಾಗಿ ಲೈವ್ ಸ್ಥಳ ಹಂಚಿಕೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿದ್ದಾರೆ."
+    },
+    "location_stopped": {
+      "title": "ದಾನಿ {donor} ಸ್ಥಳ ಹಂಚಿಕೆಯನ್ನು ನಿಲ್ಲಿಸಿದ್ದಾರೆ",
+      "message": "ದಾನಿ {donor} '{title}' ಗಾಗಿ ಲೈವ್ ಸ್ಥಳ ಹಂಚಿಕೆಯನ್ನು ನಿಲ್ಲಿಸಿದ್ದಾರೆ."
+    },
+    "donor_arrived": {
+      "title": "ದಾನಿ {donor} ಹತ್ತಿರ ತಲುಪಿದ್ದಾರೆ",
+      "message": "ದಾನಿ {donor} '{title}' ಗಾಗಿ {hospital} ನಿಂದ 100 ಮೀಟರ್ ಒಳಗಿದ್ದಾರೆ."
+    }
+  }
+}
