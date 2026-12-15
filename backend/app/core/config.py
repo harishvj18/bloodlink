@@ -1,4 +1,5 @@
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from pydantic import model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -48,13 +49,38 @@ class Settings(BaseSettings):
         return [origin.strip().rstrip("/") for origin in self.CORS_ORIGINS.split(",") if origin.strip()]
 
     @property
+    def requires_db_ssl(self) -> bool:
+        if self.DATABASE_SSL:
+            return True
+        url = self.DATABASE_URL.strip()
+        if not url.startswith(("mysql://", "mysql+pymysql://")):
+            return False
+        parsed = urlsplit(url)
+        for key, val in parse_qsl(parsed.query, keep_blank_values=True):
+            if key.lower() in ("ssl-mode", "ssl_mode", "ssl"):
+                return val.strip().lower() not in ("", "false", "0", "disabled", "none")
+        return False
+
+    @property
     def sqlalchemy_url(self) -> str:
         url = self.DATABASE_URL.strip()
         if url.startswith("sqlite:///./"):
             filename = url.removeprefix("sqlite:///./")
             return f"sqlite:///{(BASE_DIR / filename).as_posix()}"
-        if url.startswith("mysql://"):
-            return "mysql+pymysql://" + url.removeprefix("mysql://")
+        if url.startswith(("mysql://", "mysql+pymysql://")):
+            if url.startswith("mysql://"):
+                url = "mysql+pymysql://" + url.removeprefix("mysql://")
+            parsed = urlsplit(url)
+            filtered_qs = [
+                (k, v)
+                for k, v in parse_qsl(parsed.query, keep_blank_values=True)
+                if k.lower() not in ("ssl-mode", "ssl_mode", "ssl")
+            ]
+            if not any(k.lower() == "charset" for k, _ in filtered_qs):
+                filtered_qs.append(("charset", "utf8mb4"))
+            return urlunsplit(
+                (parsed.scheme, parsed.netloc, parsed.path, urlencode(filtered_qs), parsed.fragment)
+            )
         return url
 
     @model_validator(mode="after")

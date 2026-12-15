@@ -9,7 +9,7 @@ if settings.sqlalchemy_url.startswith("sqlite"):
     connect_args["check_same_thread"] = False
 else:
     engine_kwargs["pool_recycle"] = 280
-    if settings.DATABASE_SSL:
+    if settings.requires_db_ssl:
         connect_args["ssl"] = {}
 
 engine = create_engine(

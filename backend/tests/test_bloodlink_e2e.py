@@ -1489,10 +1489,11 @@ def test_stage9_deployment_readiness(client: TestClient, tmp_path):
 
     prod_settings = Settings(
         ENVIRONMENT="production",
-        DATABASE_URL="mysql://user:pass@db.example.com:3306/bloodlink?charset=utf8mb4",
+        DATABASE_URL="mysql://user:pass@db.example.com:3306/bloodlink?ssl-mode=REQUIRED",
         CORS_ORIGINS="https://bloodlink.vercel.app/, http://localhost:3000 ",
     )
     assert prod_settings.sqlalchemy_url == "mysql+pymysql://user:pass@db.example.com:3306/bloodlink?charset=utf8mb4"
+    assert prod_settings.requires_db_ssl is True
     assert prod_settings.cors_origins == ["https://bloodlink.vercel.app", "http://localhost:3000"]
 
     # 3. Every model compiles cleanly to MySQL DDL
